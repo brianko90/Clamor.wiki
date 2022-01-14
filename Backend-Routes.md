@@ -43,3 +43,6 @@
 * `GET` `/api/conversations` - Gets all conversations
 * `GET` `/api/conversations/:id` - Gets a specific conversation
 * `GET` `/api/conversations/:id/messages` - Gets all messages to a specific conversation
+* `POST` `/api/conversations` - Creates a new conversation
+* `DELETE` `/api/conversations/:id` - Deletes a conversation
+* `PATCH` `/api/conversations/:id` - Updates a conversation
