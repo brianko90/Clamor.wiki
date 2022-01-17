@@ -40,11 +40,8 @@
 * `GET` `/api/conversations/:conversation_id/messages` - Gets all messages to a specific conversation
 * `GET` `/api/channels/:channel_id/messages` - Gets all messages to a specific channel
 
-### `conversations` 
+### `memberships` 
 
-* `GET` `/api/conversations` - Gets all conversations
-* `GET` `/api/conversations/:id` - Gets a specific conversation
-* `GET` `/api/conversations/:id/messages` - Gets all messages to a specific conversation
-* `POST` `/api/conversations` - Creates a new conversation
-* `DELETE` `/api/conversations/:id` - Deletes a conversation
-* `PATCH` `/api/conversations/:id` - Updates a conversation
+* `POST` `/api/memberships` - Adds a user to a server
+* `DELETE` `/api/memberships/:id` - Removes a user from the server
+
