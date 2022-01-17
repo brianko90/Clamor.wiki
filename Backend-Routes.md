@@ -8,6 +8,8 @@
 
 * `GET` `/api/users/:id` - Can get a user by their id
 * `POST` `/api/users` - Creates a new user
+* `PATCH` `/api/users/:id` - Updates user information
+* `DELETE` `/api/users/:id` - Deletes a user
 
 ### `session` 
 
