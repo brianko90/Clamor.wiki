@@ -45,22 +45,27 @@
 | `id`          | integer   | primary key, not null        |
 | `user_id`     | integer   | foreign key, index, not null |
 | `body`        | text      | not null                     |
-| `messageable` | references| polymorphic.                 |
+| `channel id`  | integer   | foreign key, index, not null |
 | `created at`  | datetime  | not null                     |
 | `updated_at`  | datetime  | not null                     |
 
 * `user_id` references the `users` table and is indexed
-* `messageable` references the `channel` or `conversations` tables
+* `channel_id` references the channel table
 * `convo_type` will either be a direct/private message or a channel message
 
-## `conversations`
+## `directMessage`
 
 | Column Name  | Data Type | Details               |
 |--------------|-----------|-----------------------|
 | `id`         | integer   | primary key, not null |
-| `name`       | string    | not null              |
+| `user_id`    | integer   | not null, indexed     |
+| `friend_id`  | integer   | not null, indexed     |
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
+
+* `user_id` references `users` table
+* `friend_id` references `users` table
+* `user_id` and `friend_id` are both indexed
 
 ## `friends`
 
@@ -73,4 +78,18 @@
 | `updated_at` | datetime  | not null                     |
 
 * `user1_id` and `user2_id` both reference the `users` table and are both indexed
+
+## `memberships`
+
+| Column Name  | Data Type | Details                      |
+|--------------|-----------|------------------------------|
+| `id`         | integer   | primary key, not null        |
+| `user_id`    | integer   | foreign key, index, not null |
+| `server_id`  | integer   | foreign key, index, not null |
+| `created_at` | datetime  | not null                     |
+| `updated_at` | datetime  | not null                     |
+
+* `user_id` and `server_id` are both indexed and foreign keys
+* `user_id` references the `users` table
+* `server_id` references the `servers` table
 
