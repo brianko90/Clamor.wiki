@@ -61,7 +61,7 @@
       }
     },
 
-    memberships: {
+    serverMemberships: {
       1: {
         id: 1,
         user_id: 1,
@@ -93,14 +93,14 @@
       1: {
         id: 1,
         sender_id: 1,
-        friend_id: 10,
+        dm_id: 1,
         body: "hello"
       },
-      
+
       2: {
         id: 2,
         sender_id: 10,
-        friend_id: 20,
+        dm_id: 1,
         body: "hi"
       }
     },
