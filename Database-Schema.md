@@ -15,7 +15,7 @@
 
 ## `servers`
 
-| `Column Name` | Data Type | Details                      |
+|  Column Name  | Data Type | Details                      |
 |---------------|-----------|------------------------------|
 | `id`          | integer   | primary key, not null        |
 | `owner_id`    | integer   | foreign key, index, not null |
@@ -50,9 +50,8 @@
 | `created at`  | datetime  | not null                     |
 | `updated_at`  | datetime  | not null                     |
 
-* `sender_id` and `receiver_id` reference the `users` table and are indexed
+* `sender_id` reference the `users` table and is indexed
 * `channel_id` references the channel table
-* `convo_type` will either be a direct/private message or a channel message
 
 ## `direct_messages`
 
@@ -60,14 +59,12 @@
 |--------------|-----------|-----------------------|
 | `id`         | integer   | primary key, not null |
 | `user_id`    | integer   | not null, indexed     |
-| `friend_id`  | integer   | not null, indexed     |
 | `body`       | text      | not null              |
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
 
 * `user_id` references `users` table
-* `friend_id` references `users` table
-* `user_id` and `friend_id` are both indexed
+* `user_id` is indexed
 
 ## `friends`
 
