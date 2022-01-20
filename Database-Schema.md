@@ -64,7 +64,8 @@
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
 
-* `user_id` references `users` table
+* `user_id` references the `users` table
+* `dm_id` references the `dm_memberships` table
 * `user_id` is indexed
 
 ## `friends`
