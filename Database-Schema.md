@@ -46,8 +46,8 @@
 | `id`          | integer   | primary key, not null        |
 | `sender_id`   | integer   | foreign key, index, not null |
 | `body`        | text      | not null                     |
-| `channel id`  | integer   | foreign key, index, not null |
-| `created at`  | datetime  | not null                     |
+| `channel_id`  | integer   | foreign key, not null        |
+| `created_at`  | datetime  | not null                     |
 | `updated_at`  | datetime  | not null                     |
 
 * `sender_id` reference the `users` table and is indexed
@@ -60,7 +60,7 @@
 | `id`         | integer   | primary key, not null |
 | `user_id`    | integer   | not null, indexed     |
 | `body`       | text      | not null              |
-| `dm_id`      | text      | not null              |
+| `dm_id`      | integer   | not null              |
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
 
