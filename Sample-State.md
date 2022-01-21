@@ -28,14 +28,14 @@
     servers: {
       1: {
         id: 1,
-        owner_id: 10,
+        ownerId: 10,
         name: "AA Cohort Oct 25",
         imageUrl: "server1.png", 
       },
 
       10: {
         id: 10,
-        owner_id: 20,
+        ownerId: 20,
         name: "Beard Fun",
         imageUrl: "server10.png",
       }
@@ -44,19 +44,19 @@
     channels: {
       1: {
         id: 1,
-        server_id: 1,
+        serverId: 1,
         name: "general"
       },
 
       2: {
         id: 2,
-        server_id: 10,
+        serverId: 10,
         name: "general"
       },
 
       3: {
         id: 3,
-        server_id: 10,
+        serverId: 10,
         name: "beard maintenance"
       }
     },
@@ -64,43 +64,43 @@
     serverMemberships: {
       1: {
         id: 1,
-        user_id: 1,
-        server_id: 10
+        userId: 1,
+        serverId: 10
       },
 
       2: {
         id: 2,
-        user_id: 1,
-        server_id: 10
+        userId: 1,
+        serverId: 10
       },
 
       3: {
         id: 3,
-        user_id: 20,
-        server_id: 10
+        userId: 20,
+        serverId: 10
       }
     },
 
     friendships: {
       1: {
         id: 1,
-        user_id: 1,
-        friend_id: 10
+        userId: 1,
+        friendId: 10
       }
     },
 
     directMessages: {
       1: {
         id: 1,
-        sender_id: 1,
-        dm_id: 1,
+        senderId: 1,
+        dmId: 1,
         body: "hello"
       },
 
       2: {
         id: 2,
-        sender_id: 10,
-        dm_id: 1,
+        senderId: 10,
+        dmId: 1,
         body: "hi"
       }
     },
@@ -108,15 +108,15 @@
     messages: {
       1: {
         id: 1,
-        sender_id: 1,
-        channel_id: 2,
+        senderId: 1,
+        channelId: 2,
         body: "hey everyone"
       },
 
       2: {
         id: 2,
-        sender_id: 10,
-        channel_id: 2,
+        senderId: 10,
+        channelId: 2,
         body: "how's it going everybody!"
       }
     }
@@ -129,7 +129,7 @@
   },
 
   session: {
-    current_user_id: 1
+    currentUserId: 1
   },
 
   errors: {
