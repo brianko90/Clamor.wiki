@@ -22,10 +22,10 @@ ServersList and UserInfo are always shown regardless of whether you are in a dir
 * `FriendsList` - shows the list of friends of the logged in user
 * `DirectMessage` - shows a list of direct messages with other users on left side of window
 
-`/@me/:directmessage_id` // Route for if a direct message conversation is selected
+`/@me/:directmessageId` // Route for if a direct message conversation is selected
 * `DirectMessage` - shown if a specific conversation between a friend is selected
 
-`/channels/:server_id/:channel_id` // Route for if a server is selected from ServersList
+`/channels/:serverId/:channelId` // Route for if a server is selected from ServersList
 * `ChannelsList` - shown on the left and replaces the FriendsList when a server is selected
 * `Channel` - shown in center, it is the main component like the DirectMessage component
 * `MembersList` - shown on right hand side of webpage and displays list of all members of server
