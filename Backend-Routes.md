@@ -30,7 +30,6 @@
 * `POST` `/api/channels` - Creates a new channel
 * `DELETE` `/api/channels/:channel_id` - Deletes a channel
 * `PATCH` `/api/channels/:channel_id` - Updates an existing channel
-* `GET` `/api/channels/:channel_id/messages` - Gets all messages to this specific channel
 
 ### `messages`
 
