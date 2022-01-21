@@ -26,7 +26,6 @@
 
 ### `channels`
 
-* `GET` `/api/channels` - Grabs all channels
 * `POST` `/api/channels` - Creates a new channel
 * `DELETE` `/api/channels/:channel_id` - Deletes a channel
 * `PATCH` `/api/channels/:channel_id` - Updates an existing channel
