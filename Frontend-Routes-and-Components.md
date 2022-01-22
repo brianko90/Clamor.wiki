@@ -9,7 +9,7 @@
 * `SignupForm`
 
 `/login`
-* `SessionForm`
+* `LoginForm`
 
 #### Logged In:
 
