@@ -9,15 +9,14 @@ Clamor is a clone app of Discord which is a free voice, video, and text chat app
 
 ## 2. Servers (2 days)
 
-* Account users can create and delete servers
-* Users can join public servers and can be invited to join private servers
-* Servers can be customized by adding channels/icons
-* Server channels, name, and image can be updated
+* Account users can create servers that can be either public or private
+* Server owners can update the name of the server and delete the server
+* Server members can leave a server if they no longer wish to be a part of it
 
 ## 3. Channels Within Servers (1 day)
 
-* Users that have permissions can create/delete server channels
 * Channels are usually topic specific chatrooms within a server
+* Users can take part in different conversations within a server depending on the category
 
 ## 4. Live Chat (3 days)
 
