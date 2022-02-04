@@ -8,20 +8,6 @@
         username: "DemoUser",
         email: "demo@gmail.com",
         imageUrl: "test.png",
-      },
-
-      10: {
-        id: 10,
-        username: "brianko",
-        email: "brian@gmail.com",
-        imageUrl: "brian.png",
-      },
-
-      20: {
-        id: 20,
-        username: "darren",
-        email: "darren.aa.com",
-        imageUrl: "darren.png",
       }
     },
 
