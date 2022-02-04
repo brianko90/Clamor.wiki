@@ -42,8 +42,15 @@
 * `POST` `/api/memberships` - Adds a user to a server
 * `DELETE` `/api/memberships/:server_id` - Removes a user from the server
 
-### `dmMemberships`
+### `conversationMemberships`
 
-* `POST` `/api/dmMemberships` - Adds a user to a direct message conversation
-* `DELETE` `/api/dmMemberships/:dm_id` - Removes a user from a direct message conversation
+* `POST` `/api/conversationMemberships` - Adds a user to a direct message conversation
+* `DELETE` `/api/conversationMemberships/:conversation_id` - Removes a user from a direct message conversation
+
+### `conversations`
+
+* `POST` `/api/conversations` - Creates a new conversation
+* `GET` `/api/conversations/:conversation_id` - Grabs a specific conversation
+* `GET` `/api/conversations` - Grabs all conversations
+* `DELETE` `/api/conversations/:conversation_id` - Deletes a specific conversation
 
