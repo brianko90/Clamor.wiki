@@ -68,17 +68,19 @@
 * `dm_id` references the `dm_memberships` table
 * `user_id` is indexed
 
-## `friends`
+## `friendships`
 
 | Column Name  | Data Type | Details                      |
 |--------------|-----------|------------------------------|
 | `id`         | integer   | primary key, not null        |
-| `user1_id`   | integer   | foreign key, index, not null |
-| `user2_id `  | integer   | foreign key, index, not null |
+| `user_id`    | integer   | foreign key, index, not null |
+| `friend_id`  | integer   | foreign key, index, not null |
+| `status`     | integer   | not null                     |
 | `created_at` | datetime  | not null                     |
 | `updated_at` | datetime  | not null                     |
 
-* `user1_id` and `user2_id` both reference the `users` table and are both indexed
+* `user_id` and `friend_id` both reference the `users` table and are both indexed
+* `status` determines the status of the friendship (incoming, outgoing, friends)
 
 ## `server_memberships`
 
@@ -94,17 +96,27 @@
 * `user_id` references the `users` table
 * `server_id` references the `servers` table
 
-## `dm_memberships`
+## `conversation_memberships`
+
+| Column Name       | Data Type | Details                      |
+|-------------------|-----------|------------------------------|
+| `id`              | integer   | primary key, not null        |
+| `user_id`         | integer   | foreign key, index, not null |
+| `conversation_id` | integer   | foreign key, index, not null |
+| `created_at`      | datetime  | not null                     |
+| `updated_at`      | datetime  | not null                     |
+
+* `user_id` and `conversation_id` are both indexed and foreign keys
+* `user_id` references the `users` table
+* `conversation_id` references the `conversations` table
+
+## `conversations`
 
 | Column Name  | Data Type | Details                      |
 |--------------|-----------|------------------------------|
 | `id`         | integer   | primary key, not null        |
-| `user_id`    | integer   | foreign key, index, not null |
-| `dm_id`      | integer   | foreign key, index, not null |
+| `owner_id`   | integer   | foreign key, index, not null |
 | `created_at` | datetime  | not null                     |
 | `updated_at` | datetime  | not null                     |
 
-* `user_id` and `dm_id` are both indexed and foreign keys
-* `user_id` references the `users` table
-* `dm_id` references the `direct_messages` table
-
+* `owner_id` is indexed and references the `users` table
